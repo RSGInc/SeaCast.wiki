@@ -1,6 +1,5 @@
 The latest model inputs are available on Github.
-* [Download 2018 SeaCast Scenario Inputs](https://github.com/RSGInc/SeaCastScenarioInputs)  (5.17 GB)
-* [Download 2040 SeaCast Inputs] (1.8 GB)
+* [Download SeaCast Scenario Inputs](https://github.com/RSGInc/SeaCastScenarioInputs)  ([[UNDER CONSTRUCTION]] SIZE HERE in GB)
 
 
 The following table lists the directories and files in the `inputs` folder under the model directory root. Inputs are separated into the following directories:
@@ -10,8 +9,9 @@ The following table lists the directories and files in the `inputs` folder under
 * [**model**](https://github.com/RSGInc/SeaCast/wiki/Inputs#model-inputs): model assumptions like coefficient values, parameters, and lookup tables. These generally do not change across model years and scenarios and are part of the SeaCast codebase on GitHub.
 * [**scenario**](https://github.com/RSGInc/SeaCast/wiki/Inputs#scenario-inputs): when a model run is started, a scenario folder is generated and populated with inputs copied from a location as specified in the input_configuration file. (This folder does not show up before initiating a model run.) Inputs in this folder are scenario specific and include network and various land use data. These inputs are external data provided by PSRC.
 
-This folder also contains 2 Anaconda virtual environment templates (stored on GitHub) to be used on initial setup of SeaCast. 
+This folder also contains 3 Anaconda virtual environment templates (stored on GitHub) to be used on initial setup of SeaCast. 
 * environment.yml
+* airport_model_env.yaml
 * summary.yml
 
 The following details discuss the 4 input categories mentioned above in more detail.

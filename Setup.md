@@ -43,7 +43,7 @@ These components may be run or skipped individually, as defined by parameters in
 
 |Variable|Default Setting|Description|
 |----|----|----|
-|model_year|'2018|Model year used to look up year-specific inputs|
+|model_year|'2018'|Model year used to look up year-specific inputs|
 |base_year|'2018'|Should be always be 2018 regardless of scenario, unless using another base year|
 |soundcast_inputs_dir|'C:/users/jane/seacast_test/seacastscenarioinputs-master/inputs'|top-level location of input directory|
 |landuse_inputs|'land_use_2018'| folder name for land use inputs nested within scenario inputs directory |
@@ -71,6 +71,15 @@ These components may be run or skipped individually, as defined by parameters in
 ||||
 |add_distance_pricing|False (in base year; True in future years generally)|Apply per-mile pricing|
 |distance_rate_dict|{'am' : 13.5, 'md' : 8.5, 'pm' : 13.5, 'ev' : 8.5, 'ni' : 8.5}|Prices per mile applied when 
+||||
+|num_enplanements|24894338|Number of enplanements at SeaTac airport (should be updated for future year)|
+|connecting|7184927|Number of connections at SeaTac airport (should be updated for future year)|
+||||
+|households_persons_file|r'inputs\scenario\landuse\hh_and_persons.h5'|synthetic population file to be used for household resampling|
+|sampling_option|2|one of the three sampling strategy used as described in *pop_sample_district* below|
+|pop_sample_district |{'City of SeaTac':[1,4,2], 'Rest of King County':[1,1,0.75], 'Rest':[1,1,0.75],}|sampling strategies available for household resampling|
+|zone_district_file|r'inputs\model\lookup\hh_sampling_region_taz.csv'|intermediate input file for household resampling|
+|taz_sample_rate_file|r'inputs\model\lookup\taz_sample_rate.txt'|intermediate input file for household resampling|
 ||||
 |run_integrated|False|For integration with urbansim|
 |should_build_shadow_price|False|Drive-to-transit shadow pricing control|

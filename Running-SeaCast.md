@@ -9,9 +9,5 @@ Next to the cursor, you should see "(model_py3)" indicating your virtual environ
 
 Sit back and relax. Run times are about 22 hours on recommended server configurations. 
 
-To run a single assignment in SeaCast model please follow th instructions on [Running SeaCast Single Assignment](https://github.com/RSGInc/SeaCast/wiki/Running-SeaCast-Single-Assignment)
-
-To run a select link analysis in SeaCast model please follow the instructions on [Select Link Analysis in SeaCast](https://github.com/RSGInc/SeaCast/wiki/Select-Link-Analysis-SeaCast).
-
 ----
 ### Next Step: [Interpret Results](https://github.com/RSGInc/SeaCast/wiki/Model-Results)

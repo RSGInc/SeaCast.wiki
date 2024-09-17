@@ -1,5 +1,5 @@
 # SeaCast User's Guide
-The wiki describes the basic theory and process to use SeaCast for travel modeling applications. [Click here to download the latest code and inputs](). SeaCast model is the SoundCast model that emphasizes SeaTac region.
+The wiki describes the basic theory and process to use SeaCast for travel modeling applications. [Click here to download the latest code and inputs](https://github.com/RSGInc/SeaCast/archive/refs/heads/master.zip). SeaCast model is the SoundCast model that emphasizes SeaTac region.
 
 ### Model Design
 - [Overview](https://github.com/RSGInc/SeaCast/wiki/Overview)

@@ -6,7 +6,7 @@ At the end of a model run, a number of outputs are produced in Excel, HTML, and 
 
 The other most useful outputs include the following spreadsheets:
 - **outputs\network\network_summary_detailed.xlsx**: several sheets reporting a wide variety of results, from traffic counts to transit boardings and VMT, VHT, and delay by time of day. 
-- **outputs\daysim\DaysimReport.xlsx**: basic summaries of Daysim models including average trip length, VMT per person, et c.
+- **outputs\daysim\DaysimReport.xlsx**: basic summaries of Daysim models including average trip length, VMT per person, etc.
 
 The standard outputs are stored in the \outputs directory, in the format below. See the detailed wiki page for [full list of outputs](https://github.com/RSGInc/SeaCast/wiki/Outputs) produced from a model run.
 - \outputs
@@ -57,3 +57,4 @@ The standard outputs are stored in the \outputs directory, in the format below. 
     - **\transit**
         - **freq_transit_access.csv**
         - **transit_summary.xlsx**
+    - **\airport:** The outputs from airport model. The details of these outputs can be found [[UNDER CONSTRUCTION]]

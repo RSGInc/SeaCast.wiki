@@ -41,9 +41,9 @@ SeaCast is designed to run in a virtual environment, which maintains a consisten
 * **Every time a new prompt is opened, the virtual environment must be activated as above.** This ensures that Python is using the correct set of libraries to run SeaCast. 
 * Run the following command to build a virtual environment called "summary" for running SeaCast summaries:
     `conda env create -f inputs\summary-spec.yml`
-* Run the following command to build a virtual environment called "summary" for running SeaCast summaries:
-    `conda env create -f inputs\summary-spec.yml`
-* SeaCast will automatically switch between these two environments as necessary. 
+* Run the following command to build a virtual environment called "seatac_airport" for running Airport sub-model:
+    `conda env create -f inputs\airport_model_env.yaml`
+* SeaCast will automatically switch between these three environments as necessary. 
 
 ## Emme Setup
 The current version of SeaCast (v3.0 and later) relies on Python 3, and thus requires a Python 3 based version of Emme. PSRC uses Emme version 4.5.1.1. All future releases of Emme will use Python 3 so more recent releases should work as well.

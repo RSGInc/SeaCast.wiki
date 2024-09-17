@@ -9,8 +9,7 @@ The master model directory should contain the following directories/files after 
 |Banks|Directory|Model Run|Emme banks|
 |working|Directory|Model Run|DaySim working directory|
 |[outputs](https://github.com/RSGInc/SeaCast/wiki/Outputs)|Directory|Model Run|Model outputs|
-|run_soundcast.py|File|Initial Setup|Main model run file|
-|[emme_configuration.py]()|File|Initial Setup|Emme configuration settings file|
-|[input_configuration.py]()|File|Initial Setup|Model configuration settings file|
-|input_configuration_ simple.py|File|Initial Setup|Model configuration settings file (simple version)|
-|[daysim_configuration_ template.properties]()|File|Initial Setup|DaySim configuration settings template file|
+|run_seacast.py|File|Initial Setup|Main model run file|
+|emme_configuration.py|File|Initial Setup|Emme configuration settings file|
+|input_configuration.py|File|Initial Setup|Model configuration settings file|
+|daysim_configuration_ template.properties|File|Initial Setup|DaySim configuration settings template file|

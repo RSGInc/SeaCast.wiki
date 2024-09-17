@@ -20,6 +20,9 @@ The following is a list of scripts used in the model system:
 |`scripts/utils/` update_parking.py|Updates parcel-level parking data
 |`scripts/summarize/WriteRoster/` RosterWriter.cs|C# script to write DaySim roster file
 |**Other Demand Models**|
+|`scripts/airport/` update_enplanements.py|Creates a configuration file for aiport model using the enplanenment information from *input_configuration.py*
+|`scripts/airport/` airport_preprocessor.py|Creates the input data for airport model
+|`scripts/airport/` simulation.py|Runs airport model
 |`scripts/bikes/` bike_model.py|Runs bike model
 |`scripts/trucks/` truck_model.py|Runs truck model
 |`scripts/supplemental/` generation.py|Runs supplemental trip generation
