@@ -1,14 +1,5 @@
 SeaCast was calibrated to the following data sources:
-* [the 2018 Household Travel Survey]()
+* the 2018 Household Travel Survey
 * 2018 Highway Counts and Truck Counts
-* 2018 Transit Boardings
 
-Many of the calibration results can be found in [this calibration dashboard]().
-
-[Highway Count Validation]()
-
-[Transit Boardings Validation]()
-
-[Truck Volume Calibration]
-
-[JBLM and Airport Calibration]
+The model calibration and validation report can be found in [SeaCast Validation Report](files/seacast_validation_report/SeaTac_Validation_Report.pdf "SeaTac Calibration and Validation Report")
