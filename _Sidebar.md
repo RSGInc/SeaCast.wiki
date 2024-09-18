@@ -26,7 +26,7 @@ The wiki describes the basic theory and process to use SeaCast for travel modeli
 - [Outputs](https://github.com/RSGInc/SeaCast/wiki/Outputs)
 ### Calibration and Testing
 - 2014 Estimation
-- [Calibration and Validation]([[Calibration]])
+- [Calibration and Validation](https://github.com/RSGInc/SeaCast/wiki/Calibration)
 - Older Calibration
 ### Utilities
 - [[SoundCast to SeaCast]]
