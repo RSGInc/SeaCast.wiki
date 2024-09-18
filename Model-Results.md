@@ -57,4 +57,4 @@ The standard outputs are stored in the \outputs directory, in the format below. 
     - **\transit**
         - **freq_transit_access.csv**
         - **transit_summary.xlsx**
-    - **\airport:** The outputs from airport model. The details of these outputs can be found [[UNDER CONSTRUCTION]]
+    - **\airport:** The outputs from airport model. The details of these outputs can be found in [Airport Model Document](files/airport_design_document/Airport_Model_Design.pdf "Airport Model Design Document")

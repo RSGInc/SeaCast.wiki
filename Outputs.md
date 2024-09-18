@@ -15,7 +15,7 @@ The following is a list of files produced by the model in the `outputs` folder u
 |**bike**|Folder||
 |bike_attr.csv|File|Link attributes for bike assignment|
 |**compare**|aggregated Daysim outputs at various levels of geography, used to compare run results||
-|**airport**|Folder|A detail list of aiport outputs can be found in the document [[UNDER CONTRUCTION]]|
+|**airport**|Folder|A detail list of aiport outputs can be found in the [Airport Model Document](files/airport_design_document/Airport_Model_Design.pdf "Airport Model Design Document")|
 |**daysim**|Folder||
 |[_trip.tsv](https://github.com/RSGInc/SeaCast/wiki/Outputs#trip-file-_triptsv)|File|Trips|
 |[_tour.tsv](https://github.com/RSGInc/SeaCast/wiki/Outputs#tour-file-_tourtsv)|File|Tours|
