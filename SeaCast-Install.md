@@ -57,6 +57,7 @@ Click "Apply" and "Install Modeller Package". If installed properly, the button 
 Additionally, it's recommended to change the following paths for Toolboxes in the Application Options windows from above:
 
     - %<$ProjectPath>%\standard.mtbx
+    - %<$EmmePath>%\toolboxes\agent.mtbx (if available)
     - %<$EmmePath>%\toolboxes\manual.mtbx
 
 To check that Emme is working properly for the "model" environment, open an Anaconda prompt and try the following commands:
