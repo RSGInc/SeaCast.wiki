@@ -12,13 +12,17 @@ The wiki describes the basic theory and process to use SeaCast for travel modeli
     - Design Presentation
 
 ### Model Use
-- [Install](https://github.com/RSGInc/SeaCast/wiki/SeaCast-Install)
-- [Setup](https://github.com/RSGInc/SeaCast/wiki/Setup)
-- [Run](https://github.com/RSGInc/SeaCast/wiki/Running-SeaCast)
-- [Interpret Results](https://github.com/RSGInc/SeaCast/wiki/Model-Results)
-- [Python Tips for Working with Data](https://github.com/RSGInc/SeaCast/wiki/Python-Tips-for-Working-with-Soundcast-Data)
-- Cloud Information
-- Troubleshooting
+Step 1 - [Install](https://github.com/RSGInc/SeaCast/wiki/SeaCast-Install) - This step is only performed once per machine.
+
+Step 2 - [Setup](https://github.com/RSGInc/SeaCast/wiki/Setup) - This step is performed for every new scenarios.
+
+Step 3 - [Run](https://github.com/RSGInc/SeaCast/wiki/Running-SeaCast) - Instructions on how to run SeaCast model can be found here.
+
+Step 4 - [Interpret Results](https://github.com/RSGInc/SeaCast/wiki/Model-Results) - Model outputs are documented in this section.
+
+
+[Python Tips for Working with Data](https://github.com/RSGInc/SeaCast/wiki/Python-Tips-for-Working-with-Soundcast-Data)
+
 
 ### Model Directory
 - [Root](https://github.com/RSGInc/SeaCast/wiki/Root-Directory)

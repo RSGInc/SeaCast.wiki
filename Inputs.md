@@ -1,5 +1,5 @@
 The latest model inputs are available on Github.
-* [Download SeaCast Scenario Inputs](https://github.com/RSGInc/SeaCastScenarioInputs)  ([[UNDER CONSTRUCTION]] SIZE HERE in GB)
+* [Download SeaCast Scenario Inputs](https://github.com/RSGInc/SeaCastScenarioInputs)  ([[UNDER CONSTRUCTION]] Over 6 GB)
 
 
 The following table lists the directories and files in the `inputs` folder under the model directory root. Inputs are separated into the following directories:

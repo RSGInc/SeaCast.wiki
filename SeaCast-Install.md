@@ -34,7 +34,7 @@ SeaCast is designed to run in a virtual environment, which maintains a consisten
     
 * After installed, open an Anaconda prompt and navigate to the downloaded/cloned [SeaCast repository](https://github.com/RSGInc/SeaCast). (e.g., `cd C:\users\jane\seacast_test\seacast-master`)
 * Run the following command to build a virtual environment called "model_py3" for running SeaCast:
-    `conda env create -f inputs\model-spec.yml`
+    `conda env create -f inputs\environment.yml`
 * This could take several minutes. If you need to uninstall the "model_py3" environment at any point, you can use the command: `conda env remove -n model_py3`
 * This newly-created virtual environment *must be activated* to run SeaCast. To activate it run:
     **`activate model_py3`**
